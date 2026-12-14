@@ -1,0 +1,73 @@
+{
+  "generated": "2026-12-14T18:47:35+00:00",
+  "date": "2026-12-14",
+  "count": 5,
+  "items": [
+    {
+      "id": "0b623846c32fe090",
+      "relevance": 10,
+      "kind": "phd",
+      "title": "Structural Health Monitoring PhD Projects",
+      "org": "noma'lum",
+      "country": "noma'lum",
+      "deadline": "noma'lum",
+      "funding": "To'liq moliyalashtirilgan PhD loyihalari.",
+      "requirements": "Sun'iy intellekt va strukturaviy dinamika yo'qotishlariga qiziqish va tegishli daraja.",
+      "why": "Bu PhD mavzusi tadqiqotchining sun'iy intellekt, strukturaviy dinamika va sog'lig'ini monitoring qilish qiziqishlariga juda mos keladi.",
+      "url": "https://www.findaphd.com/phds/?Keywords=structural+health+monitoring"
+    },
+    {
+      "id": "70ca9cc82745eb98",
+      "relevance": 9,
+      "kind": "postdoc",
+      "title": "Postdoc Position in Parallel Structural Dynamics",
+      "org": "Politecnico di Torino",
+      "country": "Italy",
+      "deadline": "2026-12-22",
+      "funding": "To'liq moliyalashtirilgan",
+      "requirements": "Mexanika, aerokosmik muhandislik, kompyuter fanlari yoki matematika bo'yicha malaka.",
+      "why": "Bu Italiyadagi postdok dasturi strukturaviy dinamika va aerokosmik muhandislik sohasiga mos keladi.",
+      "url": "https://phdfinder.com/search/structural-dynamics/"
+    },
+    {
+      "id": "cdff3f95e1344a29",
+      "relevance": 9,
+      "kind": "conference",
+      "title": "International Conference on Aerospace Structures, Structural Dynamics, and Materials",
+      "org": "IASDM",
+      "country": "noma'lum",
+      "deadline": "2027-04-15",
+      "funding": "Ma'lumot berilmagan",
+      "requirements": "Aerokosmik tuzilmalar va strukturaviy dinamika bo'yicha tadqiqotlar.",
+      "why": "Konferensiya tadqiqotchining asosiy mutaxassisligi bo'lgan aerokosmik tuzilmalar va strukturaviy dinamikaga bag'ishlangan.",
+      "url": "/go/v1/AZrwXJoCSKZQayA5LAGNznKBbBKDxrGYuTBU9iJzgW5Sw4v439aJyc2r9ECutwsEL06HifqkJ9LBfYT2S6N9BcPCwyWGpkKzMHsqYE1O_r0rehJAbdsiygyqxgEaWou_lrL-6QMgdfQ5nUTYpHyOeuyUFXRjnEry-7Bg1HLCPTuhffFXt2cJgvaKcHVSeWb9A66EmbUzXsX19cziqY4jiAFW0KisZahi5L4y3XGEnJGf1aW_VLG-CWoNrkw3ClF9D2Nr8GyYgz4SHIuSeGndnz2OzpZsOqvYQ9cMZ8Hu7rwkibKvN41ko57xVbXezPbackAE"
+    },
+    {
+      "id": "eab0da8095e1fba5",
+      "relevance": 9,
+      "kind": "industry_internship",
+      "title": "Computational Mechanics & Meshing Summer Internship",
+      "org": "Synopsys",
+      "country": "United States",
+      "deadline": "noma'lum",
+      "funding": "Ma'lumot berilmagan",
+      "requirements": "Muhandislik, matematika, fizika yoki kompyuter fanlari bo'yicha magistrlik darajasini olish jarayonida bo'lish.",
+      "why": "Ushbu stajirovkada hisoblash mexanikasi va FEM bo'yicha magistr darajasiga ega tadqiqotchi uchun mos vazifalar mavjud.",
+      "url": "https://careers.synopsys.com/job/sunnyvale/computational-mechanics-and-meshing-summer-2027-internship/44408/104097323296"
+    },
+    {
+      "id": "6fe0774f57ec1c6a",
+      "relevance": 8,
+      "kind": "industry_internship",
+      "title": "Mechanical Engineering Internship",
+      "org": "noma'lum",
+      "country": "noma'lum",
+      "deadline": "noma'lum",
+      "funding": "Ma'lumot berilmagan",
+      "requirements": "Strukturaviy tahlil, qo'lda hisob-kitoblar va FEA dasturlari tajribasi.",
+      "why": "Amaliyot mexanik muhandislik va strukturaviy tahlil yo'nalishiga to'g'ri keladi.",
+      "url": "/go/v1/Ab79sF_QjO2qayA5LAEz8oD3BxvrAJNPSUKdKpmEgBNgRmV5Z8yFPHcYtmMbU20DJMwtqQo2CxJzBxG9Yzj9decJAmKk5K_YK8Y9WamiEIC0JHmhvfDzocOReR-4dm0W7qMWiPWYHLNyL_tGJpba31D5PngPQxjCznn_pdqy_mFJ2Ka-qbvKvE05Kjlm1Z20XmuD2BcmP6hY0VgceuGd84vAwez6lY_UvJEBENsAId56ESC_gkO83kOGIerhjGEQegccGzuG_ZABAG6eU5OI-R96J6aNBWTTNtIxOAK-n-kzSzF2uSwE"
+    }
+  ],
+  "health": "Manbalar: RSS 5/6 · ishlamadi: jobs.ac.uk engineering · qidiruv 10/12 · AI: Gemini"
+}
