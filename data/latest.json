@@ -1,73 +1,7 @@
 {
-  "generated": "2026-12-16T13:54:06+00:00",
-  "date": "2026-12-16",
-  "count": 5,
-  "items": [
-    {
-      "id": "c8dad8d706b40dae",
-      "relevance": 9,
-      "kind": "research_internship",
-      "title": "Summer Research Program Intern 2027, Mechanical Engineering",
-      "org": "MIT Lincoln Laboratory",
-      "country": "United States",
-      "deadline": "noma'lum",
-      "funding": "Ma'lumot berilmagan",
-      "requirements": "Mexanika yoki aerokosmik muhandislik yo'nalishida talabgor bo'lishi kerak.",
-      "why": "Bu yozgi tadqiqot stajirovkasi mexanika va aerokosmik muhandislik sohasidagi tadqiqotlarga qaratilgani uchun tadqiqotchiga mos keladi.",
-      "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Mechanical-Engineering-(Group-07-71)-MA-02420/1434255400/"
-    },
-    {
-      "id": "0f5508aeec8bc698",
-      "relevance": 9,
-      "kind": "industry_internship",
-      "title": "Aerodynamics Engineering Intern, Summer 2027",
-      "org": "Wing",
-      "country": "noma'lum",
-      "deadline": "noma'lum",
-      "funding": "Ma'lumot berilmagan",
-      "requirements": "Aerodinamika va muhandislik yo'nalishida malaka.",
-      "why": "Dronlar va eVTOL texnologiyalariga qaratilgan aerodinamika stajirovkasi tadqiqotchining dronlar sohasidagi qiziqishlariga mos keladi.",
-      "url": "https://seedtable.com/jobs/328781"
-    },
-    {
-      "id": "b49a870df3fa739a",
-      "relevance": 8,
-      "kind": "industry_internship",
-      "title": "Aerospace Engineering Internships: 2027 Roles, Pay, and ITAR Rules",
-      "org": "noma'lum",
-      "country": "noma'lum",
-      "deadline": "noma'lum",
-      "funding": "Ma'lumot berilmagan",
-      "requirements": "Aerokosmik muhandislik yo'nalishida o'qish yoki tajriba.",
-      "why": "Stajirovkasining dinamika va boshqaruv yo'nalishi tadqiqotchining strukturaviy dinamika va kosmik tizimlarga qiziqishiga mos keladi.",
-      "url": "/go/v1/AVj4XgFIqquxayKXRAFbjQkeUuS1wQ6kEZRgiyDQgmr_sRfP5EIbjCyK21C4pft_E3PmCWGzTjgXo-UeOpxyURoEJGdMHwVwEWOSIh59fBuvlaTRVqLejoe8wkEWc7lafY0HAfBJRelTnVUeuwu3_2cEO9lV2zFBT8kWLKau1qkIzR3yFBrFZCvjRWl36OJ6bxNR3QIUZ8gk3VorrdcVBmEqrBOTc9glnvDw__0ghH53CQ"
-    },
-    {
-      "id": "231143dafbabe787",
-      "relevance": 8,
-      "kind": "industry_internship",
-      "title": "2027 Summer Internship - Aerospace Engineering",
-      "org": "noma'lum",
-      "country": "noma'lum",
-      "deadline": "noma'lum",
-      "funding": "Ma'lumot berilmagan",
-      "requirements": "Aerokosmik muhandislik yo'nalishidagi talabgorlar.",
-      "why": "Kosmik kema quyi tizimlarini loyihalash va tahlil qilish ishlari tadqiqotchining kosmik tizimlar va mexanika sohasidagi qiziqishlariga mos keladi.",
-      "url": "/go/v1/AVj4XgFIqquxayKXRAFbjQkeUuS1wQ6kEZRgiyDQg0rc6E2Z2racCcmfImSntqO_J1Mpk55pcGA3u7aDX-T6_UpGasarPI08b64YSuqAEgLkI0zO3Rd4S4zsL91VDTOGVkH-4H3LSVGuHBNMQxts05SOZqv97-Jte8qw4G8R8y5M-Zbb9ZobsLDfJd8S4iZCRTRamTDeOfy6SeZ-ynJjwnInGZi_6kDbK9XNnl4P-IeVxecWxyD6_LVICKZn7B6xto7uDNvD56soEY9hqfJDxTvKBmLjQbgvSXI1V2UPZo_uG3cctsxMa4rx4k4MTCL-SUaTRFZf7n9mSVHAL3jHlTSELAOZxVkI"
-    },
-    {
-      "id": "cecf6fe0144acb19",
-      "relevance": 8,
-      "kind": "industry_internship",
-      "title": "2027 Summer Internship - Aerospace Engineering",
-      "org": "Sierra Space",
-      "country": "noma'lum",
-      "deadline": "noma'lum",
-      "funding": "Ma'lumot berilmagan",
-      "requirements": "Aerokosmik muhandislik yo'nalishi bo'yicha bilim va ko'nikmalar.",
-      "why": "Sierra Space kompaniyasining kosmik tizimlar bo'yicha stajirovkasi tadqiqotchining kosmik tizimlar va mexanika yo'nalishiga mos keladi.",
-      "url": "/go/v1/AVj4XgFIqquxayKXRAFbjQkeUuS1wQ6kEZRgiyDQhUjYgYfEqQB1IAWLs-6tpRk0u7SGlIwVKFjo4oLMLezgtjWJDCeOHmTsA_q1GhENBpZ0lQaYMkP8APyg3OdsPbcZAQdyXg8qlTaLFU73MBmIhRoaledlPKeIqQbpfztOCUswGoobYqxMBwihLPK_JkZWECAGwLRawxoU0wISoy6XWv2Oc0OM4k4UwulIuCRutRO7HR26n-QInOUY6lc-RFkD"
-    }
-  ],
-  "health": "Manbalar: RSS 5/6 · ishlamadi: jobs.ac.uk engineering · qidiruv 8/12 · AI: Gemini"
+  "generated": "2026-12-17T09:06:45+00:00",
+  "date": "2026-12-17",
+  "count": 0,
+  "items": [],
+  "health": "Manbalar: RSS 5/6 · ishlamadi: jobs.ac.uk engineering · qidiruv 8/12 · AI: AI'siz"
 }
