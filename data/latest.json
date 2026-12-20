@@ -1,73 +1,21 @@
 {
-  "generated": "2026-12-19T08:51:25+00:00",
-  "date": "2026-12-19",
-  "count": 5,
+  "generated": "2026-12-20T08:56:07+00:00",
+  "date": "2026-12-20",
+  "count": 1,
   "items": [
     {
-      "id": "446cbfaee226f513",
-      "relevance": 10,
-      "kind": "phd",
-      "title": "PhD in Multi-Fidelity Trajectory Optimization for Drone Ship Landing",
-      "org": "Delft University of Technology",
-      "country": "Netherlands",
-      "deadline": "2027-01-15",
-      "funding": "Oylik maosh beriladi (€3204—€4051)",
-      "requirements": "Aerokosmik muhandislik yoki tegishli sohada magistr darajasi",
-      "why": "Bu PhD pozitsiyasi dronlar va aerokosmik boshqaruv yo'nalishiga mos keladi.",
-      "url": "https://scholarnexus.ai/position/phd-in-multi-fidelity-trajectory-optimization-for-drone-ship-landing?id=b10d5a91-e407-426b-937e-79b0222ee4ae"
-    },
-    {
-      "id": "e48a83921d0fe86c",
-      "relevance": 10,
-      "kind": "phd",
-      "title": "PhD Position Multi-Fidelity Trajectory Optimization for Drone Ship Landing in Rough Seas",
-      "org": "Delft University of Technology (TU Delft)",
-      "country": "Netherlands",
-      "deadline": "2027-01-15",
-      "funding": "Oylik maosh €3204—€4051",
-      "requirements": "Mexanika, aerokosmik muhandislik, robototexnika yoki boshqa tegishli sohada magistr darajasi",
-      "why": "Mavzu droni boshqarish, aerokosmik muhandislik va optimallashtirish bo'yicha ilmiy izlanishlarga mos.",
-      "url": "https://www.academictransfer.com/en/jobs/366063/phd-position-multi-fidelity-trajectory-optimization-for-drone-ship-landing-in-rough-seas/"
-    },
-    {
-      "id": "5cca82b3062ca76a",
-      "relevance": 10,
-      "kind": "phd",
-      "title": "PhD Position in Multi-Fidelity Trajectory Optimization for Drone Ship Landing",
-      "org": "TU Delft",
-      "country": "Netherlands",
-      "deadline": "2027-01-15",
-      "funding": "Noma'lum",
-      "requirements": "Tegishli sohada magistr darajasi",
-      "why": "Dronlar va boshqaruv tizimlari bo'yicha PhD tadqiqot imkoniyati.",
-      "url": "https://www.owlindex.com/academic-research-opportunities/phd-multi-fidelity-trajectory-optimization-drone-ship-landing-rough/22a12ddc-1129-4f61-99fe-459b2f20bfb2/"
-    },
-    {
-      "id": "7c78e02cf3004b93",
-      "relevance": 9,
-      "kind": "industry_internship",
-      "title": "Aerodynamics Engineering Intern, Summer 2027",
-      "org": "Wing",
-      "country": "United States",
-      "deadline": "2027-01-17",
-      "funding": "Maosh to'lanadi ($128,000 — $135,000 USD yillik ekvivalent)",
-      "requirements": "Aerokosmik muhandislik yoki tegishli sohada bakalavr yoki magistr talabasi",
-      "why": "Dronlar va aerodinamika sohasidagi amaliyot tadqiqotchining qiziqishlariga mos keladi.",
-      "url": "https://kamerjob.com/offres/6e1404e5-afff-4215-b507-947070d0a91e/aerodynamics-engineering-intern-summer-2027-ee4c3c01?lang=en"
-    },
-    {
-      "id": "b4a3039211ffc75b",
-      "relevance": 9,
-      "kind": "postdoc",
-      "title": "Postdoc Position in Drone-Based Wake Characterization",
-      "org": "TU Delft",
-      "country": "Netherlands",
-      "deadline": "2027-02-01",
-      "funding": "To'liq moliyalashtiriladi",
-      "requirements": "Aerokosmik, mexanika muhandisligi yoki fizika fanlari bo'yicha ilmiy daraja.",
-      "why": "Dronlar va aerodinamika sohasidagi tadqiqotlarga juda mos keladi.",
-      "url": "https://phdfinder.com/search/drone/"
+      "id": "eed3b88276b80fd6",
+      "relevance": 6,
+      "kind": "other",
+      "title": "Flutter Conferences 2026 & 2027 | ConferenceGrid",
+      "org": null,
+      "country": null,
+      "deadline": "noma'lum",
+      "funding": "noma'lum",
+      "requirements": "AI ishlamadi, havolani oching",
+      "why": "8 hours ago · Every Flutter conference, summit, and trade show in 2026 and 2027: dates, venues, speakers and sponsors, verified against each event's own site.",
+      "url": "https://conferencegrid.com/conferences/flutter"
     }
   ],
-  "health": "Manbalar: RSS 5/6 · ishlamadi: jobs.ac.uk engineering · qidiruv 9/12 · AI: Gemini"
+  "health": "Manbalar: RSS 5/6 · ishlamadi: jobs.ac.uk engineering · qidiruv 6/12 · AI: AI'siz"
 }
