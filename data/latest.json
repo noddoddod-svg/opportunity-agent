@@ -1,21 +1,34 @@
 {
-  "generated": "2026-12-20T08:56:07+00:00",
-  "date": "2026-12-20",
-  "count": 1,
+  "generated": "2026-12-21T09:58:44+00:00",
+  "date": "2026-12-21",
+  "count": 2,
   "items": [
     {
-      "id": "eed3b88276b80fd6",
-      "relevance": 6,
-      "kind": "other",
-      "title": "Flutter Conferences 2026 & 2027 | ConferenceGrid",
-      "org": null,
-      "country": null,
+      "id": "64f14355c1e76ef6",
+      "relevance": 9,
+      "kind": "phd",
+      "title": "Data-Driven Structural Health Monitoring of Prestressed Bridge Girders",
+      "org": "noma'lum",
+      "country": "noma'lum",
       "deadline": "noma'lum",
-      "funding": "noma'lum",
-      "requirements": "AI ishlamadi, havolani oching",
-      "why": "8 hours ago · Every Flutter conference, summit, and trade show in 2026 and 2027: dates, venues, speakers and sponsors, verified against each event's own site.",
-      "url": "https://conferencegrid.com/conferences/flutter"
+      "funding": "Ma'lumot berilmagan",
+      "requirements": "Tegishli mutaxassislik va ma'lumotlar tahlili ko'nikmalari talab qilinadi.",
+      "why": "Bu mavzu tadqiqotchining struktura salomatligini monitoring qilish va ma'lumotlar tahliliga bo'lgan qiziqishiga mos keladi.",
+      "url": "https://www.findaphd.com/phds/project/data-driven-structural-health-monitoring-of-prestressed-bridge-girders-using-acoustic-emission-and-finite-element-modelling-ref-fs-es-04-2027-2/?p201355"
+    },
+    {
+      "id": "85af1d6413397539",
+      "relevance": 8,
+      "kind": "phd",
+      "title": "PhD@Tec21 Doctoral Programme 2027",
+      "org": "Tec21",
+      "country": "noma'lum",
+      "deadline": "noma'lum",
+      "funding": "To'liq moliyalashtiriladi",
+      "requirements": "Suyuqlik va qattiq jismlar mexanikasi bo'yicha ilmiy izlanishlarga qiziqish.",
+      "why": "Suyuqlik va qattiq jismlar mexanikasi aeroelastiklik va aerokosmik muhandislik yo'nalishlariga yaqindan mos keladi.",
+      "url": "/go/v1/ASjOOWB5U08Payj37AFbghMJJRlIY6U8FpFvtPMPgs82cu25Qf3YSXe7tyzMfrp18AxcLUGfg5wllyKGYeDvLVOttPNgWBXv9uFbN_ZEgi_p7Ch4ClGZLA65G83j2mgyZOfW3uw46T9k2vYAJDxYaj-8HbFPrWMWJuw7dGshMkIpBVlx9wlLdScwJ7I-HmZBn-wHl6FzCbNO_AGAKlUIPs8EcKxmrVDmmHB-nPPmBw"
     }
   ],
-  "health": "Manbalar: RSS 5/6 · ishlamadi: jobs.ac.uk engineering · qidiruv 6/12 · AI: AI'siz"
+  "health": "Manbalar: RSS 4/6 · ishlamadi: Opportunity Desk, jobs.ac.uk engineering · qidiruv 5/12 · AI: Gemini"
 }
