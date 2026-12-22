@@ -1,34 +1,73 @@
 {
-  "generated": "2026-12-21T09:58:44+00:00",
-  "date": "2026-12-21",
-  "count": 2,
+  "generated": "2026-12-22T09:44:33+00:00",
+  "date": "2026-12-22",
+  "count": 5,
   "items": [
     {
-      "id": "64f14355c1e76ef6",
+      "id": "ed99ffe961fb9002",
       "relevance": 9,
-      "kind": "phd",
-      "title": "Data-Driven Structural Health Monitoring of Prestressed Bridge Girders",
-      "org": "noma'lum",
-      "country": "noma'lum",
+      "kind": "research_internship",
+      "title": "NRIC DOME Digital Twin Modeling & Validation Intern",
+      "org": "Idaho National Laboratory",
+      "country": "United States",
       "deadline": "noma'lum",
       "funding": "Ma'lumot berilmagan",
-      "requirements": "Tegishli mutaxassislik va ma'lumotlar tahlili ko'nikmalari talab qilinadi.",
-      "why": "Bu mavzu tadqiqotchining struktura salomatligini monitoring qilish va ma'lumotlar tahliliga bo'lgan qiziqishiga mos keladi.",
-      "url": "https://www.findaphd.com/phds/project/data-driven-structural-health-monitoring-of-prestressed-bridge-girders-using-acoustic-emission-and-finite-element-modelling-ref-fs-es-04-2027-2/?p201355"
+      "requirements": "Ilmiy nashrlarga hissa qo'shish va raqamli egizaklar platformalarini baholash malakasi.",
+      "why": "Bu stajirovka raqamli egizaklar, modellashtirish va mashinali o'qitish yo'nalishlariga mos keladi.",
+      "url": "https://www.linkedin.com/jobs/view/nric-dome-digital-twin-modeling-validation-intern-summer-2027-at-idaho-national-laboratory-4501612742"
     },
     {
-      "id": "85af1d6413397539",
+      "id": "79b7994024694800",
+      "relevance": 8,
+      "kind": "research_internship",
+      "title": "AI Factory Digital Twin Intern",
+      "org": "NVIDIA",
+      "country": "United States",
+      "deadline": "noma'lum",
+      "funding": "Ma'lumot berilmagan",
+      "requirements": "Mexanika muhandisligi, issiqlik fanlari yoki hisoblash muhandisligi bo'yicha magistr yoki doktorantura talabasi.",
+      "why": "Issiqlik boshqaruvi, CFD va raqamli egizaklar sohasidagi tadqiqotlarga mos keladi.",
+      "url": "https://jobforgeos.com/jobs/ai-factory-digital-twin-intern-summer-2027-nvidia-cmxxm4l148bk1nr0136bwrdpi"
+    },
+    {
+      "id": "b1e469e6c70ecce9",
       "relevance": 8,
       "kind": "phd",
-      "title": "PhD@Tec21 Doctoral Programme 2027",
-      "org": "Tec21",
-      "country": "noma'lum",
+      "title": "2027 PhD Graduate – Spacecraft Mission Design, Navigation and Guidance and Control",
+      "org": "Johns Hopkins APL",
+      "country": "United States",
       "deadline": "noma'lum",
-      "funding": "To'liq moliyalashtiriladi",
-      "requirements": "Suyuqlik va qattiq jismlar mexanikasi bo'yicha ilmiy izlanishlarga qiziqish.",
-      "why": "Suyuqlik va qattiq jismlar mexanikasi aeroelastiklik va aerokosmik muhandislik yo'nalishlariga yaqindan mos keladi.",
-      "url": "/go/v1/ASjOOWB5U08Payj37AFbghMJJRlIY6U8FpFvtPMPgs82cu25Qf3YSXe7tyzMfrp18AxcLUGfg5wllyKGYeDvLVOttPNgWBXv9uFbN_ZEgi_p7Ch4ClGZLA65G83j2mgyZOfW3uw46T9k2vYAJDxYaj-8HbFPrWMWJuw7dGshMkIpBVlx9wlLdScwJ7I-HmZBn-wHl6FzCbNO_AGAKlUIPs8EcKxmrVDmmHB-nPPmBw"
+      "funding": "To'liq maoshli doimiy ish o'rni.",
+      "requirements": "2027-yilgi PhD bitiruvchisi bo'lishi kerak.",
+      "why": "Bu imkoniyat kosmik tizimlar va boshqaruv yo'nalishidagi tadqiqotlarga qiziqqan tadqiqotchiga mos keladi.",
+      "url": "https://career.alma.edu/jobs/spacejobs-now-2027-phd-graduate-spacecraft-mission-design-navigation-and-guidance-and-control-at-johns-hopkins-apl/"
+    },
+    {
+      "id": "68720cb4fe04b706",
+      "relevance": 7,
+      "kind": "conference",
+      "title": "Digital Twins Conferences in UK 2027",
+      "org": "Various Venues",
+      "country": "United Kingdom",
+      "deadline": "2027-01-12",
+      "funding": "Ma'lumot berilmagan",
+      "requirements": "Konferensiya mavzulariga mos ilmiy maqola yoki tezis taqdim etish.",
+      "why": "Raqamli egizaklar va bashoratli modellashtirish bo'yicha xalqaro ilmiy konferensiyalarda qatnashish imkonini beradi.",
+      "url": "https://www.allconferencealert.com/uk/digital-twins"
+    },
+    {
+      "id": "81ff54be7ea8229c",
+      "relevance": 7,
+      "kind": "research_internship",
+      "title": "Digital Twin Development Internship",
+      "org": "Idaho National Laboratory",
+      "country": "United States",
+      "deadline": "noma'lum",
+      "funding": "Doktorantura stajirovkasi uchun soatiga $36.83 - $41.29 to'lanadi.",
+      "requirements": "Doktorantura dasturida to'liq stavkada o'qish va 3.0 dan kam bo'lmagan GPA.",
+      "why": "Raqamli egizaklar va tizim modellashtirish loyihalarida ishtirok etish imkoniyatini beradi.",
+      "url": "https://www.linkedin.com/jobs/view/digital-twin-development-internship-summer-2027-at-idaho-national-laboratory-4500203822"
     }
   ],
-  "health": "Manbalar: RSS 4/6 · ishlamadi: Opportunity Desk, jobs.ac.uk engineering · qidiruv 5/12 · AI: Gemini"
+  "health": "Manbalar: RSS 5/6 · ishlamadi: jobs.ac.uk engineering · qidiruv 7/12 · AI: Gemini"
 }
